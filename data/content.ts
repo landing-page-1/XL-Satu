@@ -158,3 +158,69 @@ export const faqs = [
     answer: "Ya, seluruh harga yang dicantumkan (seperti paket FWA Rp 243.090 atau FTTH Rp 205.350) sudah termasuk PPN 11% dan biaya sewa perangkat modem standar selama berlangganan."
   }
 ];
+
+export interface InstallationDocItem {
+  id: string;
+  image: string;
+  alt: string;
+  category: string;
+  badgeTone: "blue" | "emerald";
+  title: string;
+  description: string;
+  testimonial: {
+    quote: string;
+    author: string;
+    location: string;
+  };
+}
+
+export const installationDocs: InstallationDocItem[] = [
+  {
+    id: "doc-1",
+    image: "/dokum-xl1.jpg",
+    alt: "Teknisi XL Satu melakukan penarikan dan pengecekan jalur kabel jaringan di tiang distribusi",
+    category: "Jalur Distribusi Fiber",
+    badgeTone: "blue",
+    title: "Penarikan & Pengecekan Jalur Kabel Tiang Distribusi",
+    description:
+      "Teknisi lapangan melakukan pengecekan kotak distribusi dan penarikan jalur kabel XL Satu dari tiang terdekat agar redaman sinyal tetap optimal hingga masuk ke rumah.",
+    testimonial: {
+      quote:
+        "Teknisinya datang sesuai jadwal, cek jalur kabel dari tiang sampai rumah juga rapi. Dipakai kerja WFH dan streaming keluarga sejauh ini lancar.",
+      author: "Hendra W.",
+      location: "Pelanggan XL Satu Fiber • Bekasi"
+    }
+  },
+  {
+    id: "doc-2",
+    image: "/dokum-xl2.jpg",
+    alt: "Tim teknisi bekerja di ketinggian tiang jaringan untuk memastikan konektivitas infrastruktur terpasang baik",
+    category: "Infrastruktur Jaringan",
+    badgeTone: "emerald",
+    title: "Pemasangan & Pengujian Konektivitas Tiang Jaringan",
+    description:
+      "Tim teknisi bekerja di ketinggian tiang jaringan sesuai standar keselamatan untuk memastikan penyambungan dan konektivitas infrastruktur terpasang rapi serta stabil.",
+    testimonial: {
+      quote:
+        "Koordinasi lewat WhatsApp jelas dan pemasangan tuntas di hari yang sama. Setelah dites teknisi, koneksi langsung stabil buat kebutuhan ruko.",
+      author: "Rizky Pratama",
+      location: "Pelanggan XL Satu Fiber • Tangerang"
+    }
+  },
+  {
+    id: "doc-3",
+    image: "/dokum-xl3.jpg",
+    alt: "Perangkat router Wi-Fi 6 XL Satu 5G FWA terpasang lengkap dengan kabel jaringan dan koneksi daya",
+    category: "Perangkat 5G FWA Wi-Fi 6",
+    badgeTone: "blue",
+    title: "Instalasi Router Wi-Fi 6 XL Satu (5G FWA) Siap Pakai",
+    description:
+      "Perangkat router Wi-Fi 6 XL Satu (5G FWA) terpasang lengkap dengan kabel jaringan dan koneksi daya yang tertata rapi serta telah melalui uji aktivasi sinyal.",
+    testimonial: {
+      quote:
+        "Praktis karena nggak perlu tarik kabel dari tiang jauh. Router Wi-Fi 6-nya ditaruh di ruang tengah, sinyal kencang merata sampai kamar atas.",
+      author: "Siti Rahma",
+      location: "Pelanggan XL Satu 5G FWA • Depok"
+    }
+  }
+];

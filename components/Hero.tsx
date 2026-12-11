@@ -4,7 +4,7 @@ import { createWaLink } from "@/data/content";
 
 export default function Hero() {
   return (
-    <section className="relative w-full overflow-hidden bg-gradient-to-b from-slate-900 via-blue-900 to-slate-50 text-white pb-20 pt-36 lg:pt-48">
+    <section className="relative w-full overflow-hidden bg-gradient-to-b from-slate-900 via-blue-900 to-slate-50 text-white pb-20 pt-14 sm:pt-16 lg:pt-20">
       {/* Ambient Tech Glow Elements */}
       <div className="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-blue-600 opacity-30 blur-3xl pointer-events-none"></div>
       <div className="absolute top-1/2 right-0 w-[500px] h-[500px] rounded-full bg-emerald-500 opacity-15 blur-[120px] pointer-events-none"></div>

@@ -1,8 +1,8 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { Phone, Wifi, MessageSquare, User, Menu, X } from "lucide-react";
-import { waNumber, createWaLink } from "@/data/content";
+import { MessageSquare, User, Menu, X } from "lucide-react";
+import { createWaLink } from "@/data/content";
 import Link from "next/link";
 
 export default function Navbar() {
@@ -19,35 +19,6 @@ export default function Navbar() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 shadow-sm transition-all duration-300">
-      {/* Top Promo Bar */}
-      <div className="bg-slate-900 text-white py-1.5 px-4 md:px-8 border-b border-slate-800">
-        <div className="max-w-[1240px] mx-auto flex flex-wrap items-center justify-between gap-y-1 gap-x-6 text-center md:text-left text-xs md:text-sm">
-          <div className="flex items-center gap-2 mx-auto md:mx-0 text-left">
-            <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-blue-500/20 text-blue-300 font-bold uppercase tracking-wider text-[10px] md:text-xs">
-              Partner Penjualan Mandiri
-            </span>
-            <span className="font-medium text-slate-300 text-xs hidden sm:inline">
-              Layanan Penjualan Paket XL SATU (Bukan Situs Resmi PT XL Axiata Tbk)
-            </span>
-            <span className="font-semibold text-emerald-400 text-xs sm:ml-2">
-              • Promo Pasang Baru & Konsultasi Area
-            </span>
-          </div>
-          <div className="hidden md:flex items-center gap-4">
-            <span className="font-semibold text-slate-300">Hotline Sales WhatsApp:</span>
-            <a
-              className="text-emerald-400 hover:text-emerald-300 transition-colors flex items-center gap-1 font-bold"
-              href={createWaLink("Halo Sales Internet Cepat ID, saya ingin info promo XL SATU")}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Phone size={14} />
-              0878-7410-3003
-            </a>
-          </div>
-        </div>
-      </div>
-
       {/* Main Navbar */}
       <div className={`transition-all duration-300 ${isScrolled ? "bg-white/95 backdrop-blur-md shadow-md py-3" : "bg-white/90 backdrop-blur-xl py-4"}`}>
         <div className="max-w-[1240px] mx-auto px-4 md:px-8 flex items-center justify-between gap-6">

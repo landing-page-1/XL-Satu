@@ -14,7 +14,7 @@ export default function SyaratKetentuan() {
   return (
     <div className="flex flex-col min-h-screen">
       <Navbar />
-      <main className="flex-grow w-full pt-[110px] md:pt-[130px] pb-20 bg-slate-50">
+      <main className="flex-grow w-full pt-[84px] md:pt-[96px] pb-20 bg-slate-50">
         <div className="max-w-[860px] mx-auto px-4 md:px-8">
           <div className="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-slate-200 mt-6">
             <div className="flex items-center gap-3 mb-6">
