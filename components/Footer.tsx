@@ -1,5 +1,5 @@
 import React from "react";
-import { Wifi, MessageSquare, Clock, ShieldCheck, Headset, Mail } from "lucide-react";
+import { Wifi, MessageSquare, Clock, ShieldCheck, Headset, User, MapPin } from "lucide-react";
 import { waNumber } from "@/data/content";
 
 export default function Footer() {
@@ -60,6 +60,13 @@ export default function Footer() {
             <h4 className="text-lg font-bold text-slate-900 mb-6">Kontak Sales</h4>
             <div className="space-y-4 text-sm text-slate-600">
               <div className="flex items-start gap-3">
+                <User size={18} className="text-blue-600 mt-0.5 shrink-0" />
+                <div>
+                  <p className="font-bold text-slate-900 mb-1">Nama Sales</p>
+                  <p className="font-medium">Yanti</p>
+                </div>
+              </div>
+              <div className="flex items-start gap-3">
                 <MessageSquare size={18} className="text-blue-600 mt-0.5 shrink-0" />
                 <div>
                   <p className="font-bold text-slate-900 mb-1">WhatsApp Konsultasi</p>
@@ -76,12 +83,12 @@ export default function Footer() {
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <Mail size={18} className="text-blue-600 mt-0.5 shrink-0" />
+                <MapPin size={18} className="text-blue-600 mt-0.5 shrink-0" />
                 <div>
-                  <p className="font-bold text-slate-900 mb-1">Email Layanan</p>
-                  <a href="mailto:info@internetcepat.id" className="hover:text-blue-600 font-medium transition-colors">
-                    info@internetcepat.id
-                  </a>
+                  <p className="font-bold text-slate-900 mb-1">Alamat Kantor</p>
+                  <p className="font-medium leading-relaxed">
+                    Jl. H. R. Rasuna Said No. 11–12 Blok X5, RT.7/RW.2, Kuningan Tim., Kec. Setiabudi, Kota Jakarta Selatan, DKI Jakarta 12950
+                  </p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
@@ -97,7 +104,7 @@ export default function Footer() {
 
         <div className="pt-8 border-t border-slate-200 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
           <p className="text-xs text-slate-500 max-w-2xl leading-relaxed">
-            <strong className="text-slate-600">Disclaimer:</strong> Website Internet Cepat ID (internetcepat.id) dikelola oleh Partner Penjualan Mandiri / Agen Pemasaran Terdaftar untuk membantu proses informasi, cek jangkauan jaringan, dan pendaftaran paket internet rumah XL SATU. Website ini BUKAN website resmi dari PT XL Axiata Tbk. Seluruh logo, merek dagang, dan nama produk XL SATU dimiliki sepenuhnya oleh PT XL Axiata Tbk.
+            <strong className="text-slate-600">Disclaimer:</strong> Website Internet Cepat ID (internet-cepat.id) dikelola oleh Partner Penjualan Mandiri / Agen Pemasaran Terdaftar untuk membantu proses informasi, cek jangkauan jaringan, dan pendaftaran paket internet rumah XL SATU. Website ini BUKAN website resmi dari PT XL Axiata Tbk. Seluruh logo, merek dagang, dan nama produk XL SATU dimiliki sepenuhnya oleh PT XL Axiata Tbk.
           </p>
           <p className="text-xs text-slate-400 font-medium shrink-0">
             © 2026 Internet Cepat ID. All rights reserved.
