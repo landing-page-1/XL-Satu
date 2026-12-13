@@ -6,7 +6,7 @@ export default function CtaBanner() {
   const formattedWa = "0878-7410-3003";
 
   return (
-    <section className="w-full bg-white py-24">
+    <section id="cek-area" className="w-full bg-white py-24">
       <div className="max-w-[1240px] mx-auto px-4 md:px-8">
         <div className="bg-gradient-to-r from-slate-900 via-blue-900 to-blue-700 text-white rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden border border-slate-800">
           <div className="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-emerald-500 opacity-20 blur-3xl pointer-events-none"></div>

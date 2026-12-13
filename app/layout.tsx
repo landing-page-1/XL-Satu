@@ -9,8 +9,61 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Internet Cepat ID - Partner Penjualan Internet Rumah XL Satu | Promo FWA & FTTH",
-  description: "Internet Cepat, Stabil, & Unlimited Untuk Rumah & Usaha. Dapatkan promo paket XL SATU Fiber dan FWA melalui Internet Cepat ID, partner penjualan mandiri terdaftar.",
+  metadataBase: new URL("https://internet-cepat.id"),
+  title: {
+    default: "Internet Cepat ID - Partner Penjualan Internet Rumah XL SATU | Promo FWA & FTTH",
+    template: "%s | Internet Cepat ID",
+  },
+  description:
+    "Pasang WiFi XL SATU Fiber (FTTH) dan 5G FWA unlimited untuk rumah & usaha mulai Rp 205.350/bulan. Cek jangkauan area gratis, tanpa batas kuota, proses cepat via WhatsApp.",
+  keywords: [
+    "XL SATU",
+    "XL SATU Fiber",
+    "XL SATU FWA",
+    "pasang wifi XL SATU",
+    "internet rumah unlimited",
+    "paket wifi murah",
+    "Internet Cepat ID",
+    "cek area XL SATU",
+  ],
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    url: "https://internet-cepat.id",
+    siteName: "Internet Cepat ID",
+    title: "Internet Cepat ID - Promo Pasang WiFi XL SATU Fiber & 5G FWA Unlimited",
+    description:
+      "Pasang internet rumah XL SATU Fiber (FTTH) hingga 500 Mbps & 5G FWA unlimited mulai Rp 205.350/bulan. Konsultasi & cek area gratis.",
+    images: [
+      {
+        url: "/dokum-xl1.jpg",
+        width: 1200,
+        height: 800,
+        alt: "Pemasangan jaringan internet rumah XL SATU oleh teknisi lapangan",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Internet Cepat ID - Promo Pasang WiFi XL SATU Fiber & 5G FWA",
+    description:
+      "Pasang internet rumah XL SATU Fiber (FTTH) & 5G FWA unlimited mulai Rp 205.350/bulan. Cek area gratis via WhatsApp.",
+    images: ["/dokum-xl1.jpg"],
+  },
   icons: {
     icon: [
       { url: "/icon.svg", type: "image/svg+xml" },

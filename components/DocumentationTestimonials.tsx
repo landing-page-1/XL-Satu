@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { Camera, CheckCircle2, Quote } from "lucide-react";
 import { installationDocs } from "@/data/content";
 
@@ -32,11 +33,12 @@ export default function DocumentationTestimonials() {
                 className="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200 flex flex-col"
               >
                 <div className="relative w-full aspect-[4/3] overflow-hidden bg-slate-100">
-                  <img
+                  <Image
                     src={item.image}
                     alt={item.alt}
-                    loading="lazy"
-                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-slate-900/40 to-transparent pointer-events-none" />
                 </div>

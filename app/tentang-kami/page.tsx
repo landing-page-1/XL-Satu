@@ -4,11 +4,17 @@ import Footer from "@/components/Footer";
 import FloatingWa from "@/components/FloatingWa";
 import Link from "next/link";
 import { Info, MessageSquare, Phone, User, MapPin } from "lucide-react";
-import { createWaLink, waNumber } from "@/data/content";
+import { createWaLink } from "@/data/content";
 
-export const metadata = {
-  title: "Tentang Kami & Disclaimer | Internet Cepat ID",
-  description: "Informasi profil Internet Cepat ID sebagai partner penjualan mandiri internet rumah.",
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Tentang Kami & Disclaimer",
+  description:
+    "Informasi profil Internet Cepat ID sebagai partner penjualan mandiri layanan internet rumah XL SATU (FTTH & FWA), kontak sales Yanti, dan alamat kantor.",
+  alternates: {
+    canonical: "/tentang-kami",
+  },
 };
 
 export default function TentangKami() {

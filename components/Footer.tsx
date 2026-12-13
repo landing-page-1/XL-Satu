@@ -1,5 +1,7 @@
 import React from "react";
-import { Wifi, MessageSquare, Clock, ShieldCheck, Headset, User, MapPin } from "lucide-react";
+import Link from "next/link";
+import Image from "next/image";
+import { MessageSquare, Clock, ShieldCheck, Headset, User, MapPin } from "lucide-react";
 import { waNumber } from "@/data/content";
 
 export default function Footer() {
@@ -12,9 +14,11 @@ export default function Footer() {
           <div className="lg:col-span-2 space-y-6">
             <div className="flex items-center gap-2.5">
               <div className="w-9 h-9 rounded-xl overflow-hidden shadow-sm shrink-0">
-                <img 
+                <Image 
                   src="/icon.svg" 
                   alt="Internet Cepat ID" 
+                  width={36}
+                  height={36}
                   className="w-full h-full object-cover" 
                 />
               </div>
@@ -35,29 +39,29 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-lg font-bold text-slate-900 mb-6">Pilihan Paket</h4>
+            <h3 className="text-lg font-bold text-slate-900 mb-6">Pilihan Paket</h3>
             <ul className="space-y-3 text-sm text-slate-600 font-medium">
-              <li><a href="#paket-ftth" className="hover:text-blue-600 transition-colors">XL SATU Fiber (FTTH)</a></li>
-              <li><a href="#paket-fwa" className="hover:text-blue-600 transition-colors">XL SATU Lite (FWA)</a></li>
-              <li><a href="#paket-ftth" className="hover:text-blue-600 transition-colors">Paket Gamer & Streamer</a></li>
-              <li><a href="#keunggulan" className="hover:text-blue-600 transition-colors">Bonus Kuota HP Keluarga</a></li>
-              <li><a href="#" className="hover:text-blue-600 transition-colors">Cek Area Coverage</a></li>
+              <li><Link href="/#paket-ftth" className="hover:text-blue-600 transition-colors">XL SATU Fiber (FTTH)</Link></li>
+              <li><Link href="/#paket-fwa" className="hover:text-blue-600 transition-colors">XL SATU Lite (FWA)</Link></li>
+              <li><Link href="/#paket-ftth" className="hover:text-blue-600 transition-colors">Paket Gamer & Streamer</Link></li>
+              <li><Link href="/#keunggulan" className="hover:text-blue-600 transition-colors">Bonus Kuota HP Keluarga</Link></li>
+              <li><Link href="/#cek-area" className="hover:text-blue-600 transition-colors">Cek Area Coverage</Link></li>
             </ul>
           </div>
 
           <div>
-            <h4 className="text-lg font-bold text-slate-900 mb-6">Bantuan & Legal</h4>
+            <h3 className="text-lg font-bold text-slate-900 mb-6">Bantuan & Legal</h3>
             <ul className="space-y-3 text-sm text-slate-600 font-medium">
-              <li><a href="#cara-daftar" className="hover:text-blue-600 transition-colors">Prosedur Registrasi Mandiri</a></li>
-              <li><a href="#faq" className="hover:text-blue-600 transition-colors">FAQ Seputar XL SATU</a></li>
-              <li><a href="/kebijakan-privasi" className="hover:text-blue-600 transition-colors">Kebijakan Privasi</a></li>
-              <li><a href="/syarat-ketentuan" className="hover:text-blue-600 transition-colors">Syarat & Ketentuan</a></li>
-              <li><a href="/tentang-kami" className="hover:text-blue-600 transition-colors">Tentang Kami / Disclaimer</a></li>
+              <li><Link href="/#cara-daftar" className="hover:text-blue-600 transition-colors">Prosedur Registrasi Mandiri</Link></li>
+              <li><Link href="/#faq" className="hover:text-blue-600 transition-colors">FAQ Seputar XL SATU</Link></li>
+              <li><Link href="/kebijakan-privasi" className="hover:text-blue-600 transition-colors">Kebijakan Privasi</Link></li>
+              <li><Link href="/syarat-ketentuan" className="hover:text-blue-600 transition-colors">Syarat & Ketentuan</Link></li>
+              <li><Link href="/tentang-kami" className="hover:text-blue-600 transition-colors">Tentang Kami / Disclaimer</Link></li>
             </ul>
           </div>
 
           <div>
-            <h4 className="text-lg font-bold text-slate-900 mb-6">Kontak Sales</h4>
+            <h3 className="text-lg font-bold text-slate-900 mb-6">Kontak Sales</h3>
             <div className="space-y-4 text-sm text-slate-600">
               <div className="flex items-start gap-3">
                 <User size={18} className="text-blue-600 mt-0.5 shrink-0" />

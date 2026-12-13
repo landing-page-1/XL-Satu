@@ -5,9 +5,14 @@ import FloatingWa from "@/components/FloatingWa";
 import Link from "next/link";
 import { Shield } from "lucide-react";
 
-export const metadata = {
-  title: "Kebijakan Privasi | Internet Cepat ID",
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Kebijakan Privasi",
   description: "Kebijakan privasi dan perlindungan data pelanggan di Internet Cepat ID.",
+  alternates: {
+    canonical: "/kebijakan-privasi",
+  },
 };
 
 export default function KebijakanPrivasi() {

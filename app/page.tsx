@@ -10,10 +10,12 @@ import DocumentationTestimonials from "@/components/DocumentationTestimonials";
 import Faq from "@/components/Faq";
 import Footer from "@/components/Footer";
 import FloatingWa from "@/components/FloatingWa";
+import SeoJsonLd from "@/components/SeoJsonLd";
 
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
+      <SeoJsonLd />
       <Navbar />
       <main className="flex-grow w-full flex flex-col pt-[72px]">
         <Hero />

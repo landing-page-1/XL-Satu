@@ -5,9 +5,14 @@ import FloatingWa from "@/components/FloatingWa";
 import Link from "next/link";
 import { FileText } from "lucide-react";
 
-export const metadata = {
-  title: "Syarat & Ketentuan | Internet Cepat ID",
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Syarat & Ketentuan",
   description: "Syarat dan ketentuan layanan pemesanan internet di Internet Cepat ID.",
+  alternates: {
+    canonical: "/syarat-ketentuan",
+  },
 };
 
 export default function SyaratKetentuan() {

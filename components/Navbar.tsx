@@ -4,6 +4,7 @@ import React, { useState, useEffect } from "react";
 import { MessageSquare, User, Menu, X } from "lucide-react";
 import { createWaLink } from "@/data/content";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -25,9 +26,11 @@ export default function Navbar() {
           <div className="flex items-center gap-6">
             <Link href="/" className="flex items-center gap-2.5 group">
               <div className="w-10 h-10 rounded-xl overflow-hidden shadow-sm group-hover:scale-105 transition-transform shrink-0">
-                <img 
+                <Image 
                   src="/icon.svg" 
                   alt="Internet Cepat ID" 
+                  width={40}
+                  height={40}
                   className="w-full h-full object-cover" 
                 />
               </div>
@@ -46,19 +49,19 @@ export default function Navbar() {
             <Link href="/" className="px-3 py-2 rounded-lg transition-colors bg-slate-100 text-slate-900">
               Beranda
             </Link>
-            <Link href="#paket-fwa" className="px-3 py-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+            <Link href="/#paket-fwa" className="px-3 py-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
               Paket FWA
             </Link>
-            <Link href="#paket-ftth" className="px-3 py-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+            <Link href="/#paket-ftth" className="px-3 py-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
               Paket Fiber FTTH
             </Link>
-            <Link href="#keunggulan" className="px-3 py-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+            <Link href="/#keunggulan" className="px-3 py-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
               Keunggulan
             </Link>
-            <Link href="#cara-daftar" className="px-3 py-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+            <Link href="/#cara-daftar" className="px-3 py-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
               Cara Daftar
             </Link>
-            <Link href="#faq" className="px-3 py-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+            <Link href="/#faq" className="px-3 py-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
               FAQ
             </Link>
           </nav>
@@ -77,6 +80,9 @@ export default function Navbar() {
               <User size={16} className="text-white" />
             </div>
             <button 
+              type="button"
+              aria-label={isMobileMenuOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}
+              aria-expanded={isMobileMenuOpen}
               className="xl:hidden p-2 text-slate-900"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             >
@@ -90,11 +96,11 @@ export default function Navbar() {
       {isMobileMenuOpen && (
         <div className="xl:hidden bg-white border-t border-slate-100 shadow-lg absolute w-full flex flex-col p-4 gap-2 font-semibold text-slate-700">
           <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="p-3 bg-slate-50 rounded-lg text-slate-900">Beranda</Link>
-          <Link href="#paket-fwa" onClick={() => setIsMobileMenuOpen(false)} className="p-3 hover:bg-slate-50 rounded-lg">Paket FWA</Link>
-          <Link href="#paket-ftth" onClick={() => setIsMobileMenuOpen(false)} className="p-3 hover:bg-slate-50 rounded-lg">Paket Fiber FTTH</Link>
-          <Link href="#keunggulan" onClick={() => setIsMobileMenuOpen(false)} className="p-3 hover:bg-slate-50 rounded-lg">Keunggulan</Link>
-          <Link href="#cara-daftar" onClick={() => setIsMobileMenuOpen(false)} className="p-3 hover:bg-slate-50 rounded-lg">Cara Daftar</Link>
-          <Link href="#faq" onClick={() => setIsMobileMenuOpen(false)} className="p-3 hover:bg-slate-50 rounded-lg">FAQ</Link>
+          <Link href="/#paket-fwa" onClick={() => setIsMobileMenuOpen(false)} className="p-3 hover:bg-slate-50 rounded-lg">Paket FWA</Link>
+          <Link href="/#paket-ftth" onClick={() => setIsMobileMenuOpen(false)} className="p-3 hover:bg-slate-50 rounded-lg">Paket Fiber FTTH</Link>
+          <Link href="/#keunggulan" onClick={() => setIsMobileMenuOpen(false)} className="p-3 hover:bg-slate-50 rounded-lg">Keunggulan</Link>
+          <Link href="/#cara-daftar" onClick={() => setIsMobileMenuOpen(false)} className="p-3 hover:bg-slate-50 rounded-lg">Cara Daftar</Link>
+          <Link href="/#faq" onClick={() => setIsMobileMenuOpen(false)} className="p-3 hover:bg-slate-50 rounded-lg">FAQ</Link>
           <a
             href={createWaLink("Halo Sales XL SATU, saya ingin tanya paket wifi")}
             target="_blank"

@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { MessageSquare, ArrowDown, Wifi, Zap, Wrench, Receipt, CheckCircle2, ArrowRight } from "lucide-react";
 import { createWaLink } from "@/data/content";
 
@@ -25,7 +26,7 @@ export default function Hero() {
           {/* Text Content */}
           <div className="lg:col-span-7 space-y-6">
             <h1 className="text-4xl md:text-5xl lg:text-6xl text-white tracking-tight font-extrabold leading-[1.1]">
-              Internet Cepat, Stabil, & Unlimited <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-blue-200 to-emerald-400">Untuk Rumah & Usaha</span>
+              Pasang WiFi XL SATU Cepat &amp; Unlimited <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-blue-200 to-emerald-400">Untuk Rumah & Usaha</span>
             </h1>
             <p className="text-lg md:text-xl text-blue-200 max-w-xl">
               Dapatkan koneksi tanpa hambatan dengan teknologi Fiber Optic (FTTH) & Fixed Wireless Access (FWA) Support 5G terbaru. Mulai dari <span className="font-bold text-emerald-400">Rp 205.350/bulan</span>!
@@ -101,9 +102,14 @@ export default function Hero() {
 
                 {/* Product Visual Preview */}
                 <div className="relative w-full h-56 rounded-2xl overflow-hidden bg-slate-100 mb-5 flex items-center justify-center group border border-slate-200">
-                  <img 
+                  <Image 
                     src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiUXEvg5wN-c4RmfCZBqfbY2o7L1UEn0QdHTlV78VMivomL8-_yyR2VT69qeM1iLukjXgEd62cNesF3VWilLJSWPnFGGetTsoBcQHQY2ynz5Im4t6BZuxkMnDtcj2jNF04Cta-tCwc76JNMYpptjU1y8YKPvwcAdxphJT5Mx9OHIGCW0i8lQlK0N90nZQLweTYjkOsv3xZu9Mc8jUnHHQxne_2bNNawDU1YzmWjAyQYSD2y4_17DbvQg" 
-                    alt="XL SATU 5G FWA Modem" 
+                    alt="Modem Router Wi-Fi XL SATU 5G FWA" 
+                    width={600}
+                    height={400}
+                    unoptimized
+                    loading="eager"
+                    fetchPriority="high"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent flex items-end p-4">
