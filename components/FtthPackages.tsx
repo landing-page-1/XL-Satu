@@ -104,6 +104,7 @@ export default function FtthPackages() {
                 href={createWaLink(pkg.waMessage)}
                 target="_blank"
                 rel="noopener noreferrer"
+                data-cta={`${pkg.id}_${pkg.speed}mbps`}
                 className={`w-full py-3 px-3 rounded-xl font-bold text-sm text-center transition-all ${
                   pkg.popular
                     ? 'bg-blue-600 hover:bg-blue-700 text-white shadow-md'

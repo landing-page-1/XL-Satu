@@ -5,6 +5,7 @@ import "./globals.css";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
+  display: "swap",
   variable: "--font-plus-jakarta-sans",
 });
 
@@ -114,6 +115,34 @@ export default function RootLayout({
               event: 'gtm.js'
             });
 
+            (function() {
+              try {
+                var params = new URLSearchParams(window.location.search);
+                var keys = ['gclid', 'gbraid', 'wbraid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+                var found = {};
+                var hasAny = false;
+                for (var i = 0; i < keys.length; i++) {
+                  var val = params.get(keys[i]);
+                  if (val) {
+                    found[keys[i]] = val;
+                    hasAny = true;
+                  }
+                }
+                if (hasAny) {
+                  sessionStorage.setItem('ic_ad_attribution', JSON.stringify(found));
+                }
+              } catch (e) {}
+            })();
+
+            function getAdAttribution() {
+              try {
+                var raw = sessionStorage.getItem('ic_ad_attribution');
+                return raw ? JSON.parse(raw) : {};
+              } catch (e) {
+                return {};
+              }
+            }
+
             function gtag(){window.dataLayer.push(arguments);}
             window.gtag = window.gtag || gtag;
 
@@ -127,12 +156,13 @@ export default function RootLayout({
               if (!anchor) return;
               var href = anchor.getAttribute('href') || '';
               if (href.indexOf('wa.me/') !== -1) {
-                window.dataLayer.push({
+                var attr = getAdAttribution();
+                window.dataLayer.push(Object.assign({
                   event: 'whatsapp_click',
                   whatsapp_url: href,
                   link_text: (anchor.innerText || '').trim(),
                   cta_location: anchor.getAttribute('data-cta') || 'link'
-                });
+                }, attr));
                 ${googleAdsId && googleAdsWaLabel ? `
                 gtag('event', 'conversion', {
                   send_to: '${googleAdsId}/${googleAdsWaLabel}'

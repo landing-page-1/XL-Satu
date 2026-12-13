@@ -14,7 +14,7 @@ export default function Hero() {
         {/* Tagline & High Contrast Badges */}
         <div className="flex flex-wrap items-center gap-3 mb-6">
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-600 text-white text-xs font-bold uppercase tracking-wider shadow-sm">
-            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping motion-reduce:animate-none"></span>
             PROMO PAKET XL SATU
           </span>
           <span className="text-xs md:text-sm font-medium text-blue-200/90 bg-white/10 px-3 py-1 rounded-full border border-white/10">
@@ -70,6 +70,7 @@ export default function Hero() {
                 href={createWaLink("Halo Sales XL SATU, saya mau konsultasi dan pesan paket internet sekarang")}
                 target="_blank"
                 rel="noopener noreferrer"
+                data-cta="hero_primary_wa"
                 className="inline-flex items-center justify-center gap-3 px-6 py-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base shadow-lg shadow-emerald-900/50 hover:scale-[1.02] transition-all"
               >
                 <MessageSquare className="w-6 h-6 text-emerald-200" />
@@ -103,14 +104,13 @@ export default function Hero() {
                 {/* Product Visual Preview */}
                 <div className="relative w-full h-56 rounded-2xl overflow-hidden bg-slate-100 mb-5 flex items-center justify-center group border border-slate-200">
                   <Image 
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiUXEvg5wN-c4RmfCZBqfbY2o7L1UEn0QdHTlV78VMivomL8-_yyR2VT69qeM1iLukjXgEd62cNesF3VWilLJSWPnFGGetTsoBcQHQY2ynz5Im4t6BZuxkMnDtcj2jNF04Cta-tCwc76JNMYpptjU1y8YKPvwcAdxphJT5Mx9OHIGCW0i8lQlK0N90nZQLweTYjkOsv3xZu9Mc8jUnHHQxne_2bNNawDU1YzmWjAyQYSD2y4_17DbvQg" 
+                    src="/Hero.jpg" 
                     alt="Modem Router Wi-Fi XL SATU 5G FWA" 
-                    width={600}
-                    height={400}
-                    unoptimized
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 480px"
                     loading="eager"
                     fetchPriority="high"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
+                    className="object-cover object-center group-hover:scale-105 transition-transform duration-500" 
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent flex items-end p-4">
                     <div className="flex items-center gap-2 text-white font-semibold text-sm">
@@ -148,6 +148,7 @@ export default function Hero() {
                   href={createWaLink("Halo Sales XL SATU, saya tertarik dengan Paket FWA 100 Mbps Rp 243.090")}
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-cta="hero_card_fwa_100mbps"
                   className="w-full inline-flex items-center justify-center gap-2 py-4 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-base shadow-md transition-all group"
                 >
                   <span>Pesan Paket FWA Ini Sekarang</span>

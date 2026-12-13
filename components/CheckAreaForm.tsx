@@ -42,6 +42,16 @@ export default function CheckAreaForm() {
     const waUrl = createWaLink(message);
 
     if (typeof window !== "undefined") {
+      let adAttribution: Record<string, string> = {};
+      try {
+        const raw = sessionStorage.getItem("ic_ad_attribution");
+        if (raw) {
+          adAttribution = JSON.parse(raw) as Record<string, string>;
+        }
+      } catch {
+        adAttribution = {};
+      }
+
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({
         event: "whatsapp_click",
@@ -50,6 +60,7 @@ export default function CheckAreaForm() {
         cta_location: "cek_area_form",
         service_interest: service,
         area_query: trimmedArea,
+        ...adAttribution,
       });
 
       const adsId = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID;

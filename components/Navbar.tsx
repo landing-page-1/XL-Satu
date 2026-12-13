@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { MessageSquare, User, Menu, X } from "lucide-react";
+import { MessageSquare, Menu, X } from "lucide-react";
 import { createWaLink } from "@/data/content";
 import Link from "next/link";
 import Image from "next/image";
@@ -14,7 +14,7 @@ export default function Navbar() {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 10);
     };
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -71,14 +71,12 @@ export default function Navbar() {
               href={createWaLink("Halo Sales XL SATU, saya ingin tanya paket wifi")}
               target="_blank"
               rel="noopener noreferrer"
+              data-cta="navbar_wa"
               className="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-blue-600 text-white hover:bg-blue-700 transition-all shadow-md hover:shadow-lg font-bold text-sm"
             >
               <MessageSquare size={18} className="text-emerald-300" />
               Chat Sales WA
             </a>
-            <div className="w-8 h-8 rounded-full bg-slate-900 flex items-center justify-center shrink-0 hidden md:flex">
-              <User size={16} className="text-white" />
-            </div>
             <button 
               type="button"
               aria-label={isMobileMenuOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}
@@ -105,6 +103,7 @@ export default function Navbar() {
             href={createWaLink("Halo Sales XL SATU, saya ingin tanya paket wifi")}
             target="_blank"
             rel="noopener noreferrer"
+            data-cta="navbar_mobile_wa"
             className="mt-2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-blue-600 text-white font-bold"
           >
             <MessageSquare size={18} />

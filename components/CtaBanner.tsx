@@ -45,7 +45,7 @@ export default function CtaBanner() {
                 </div>
                 <div className="sm:border-l sm:border-white/15 sm:pl-5">
                   <span className="text-xs text-emerald-300 flex items-center gap-1.5 font-bold">
-                    <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse motion-reduce:animate-none"></span>
                     Fast Response Setiap Hari
                   </span>
                   <span className="text-xs text-blue-100 block mt-0.5">

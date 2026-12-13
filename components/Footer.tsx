@@ -74,7 +74,13 @@ export default function Footer() {
                 <MessageSquare size={18} className="text-blue-600 mt-0.5 shrink-0" />
                 <div>
                   <p className="font-bold text-slate-900 mb-1">WhatsApp Konsultasi</p>
-                  <a href={`https://wa.me/${waNumber}`} className="hover:text-blue-600 font-medium transition-colors">
+                  <a
+                    href={`https://wa.me/${waNumber}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-cta="footer_wa"
+                    className="hover:text-blue-600 font-medium transition-colors"
+                  >
                     {formattedWa}
                   </a>
                 </div>

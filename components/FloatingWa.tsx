@@ -9,12 +9,13 @@ export default function FloatingWa() {
         href={createWaLink("Halo Sales XL SATU, saya ingin berlangganan wifi")}
         target="_blank"
         rel="noopener noreferrer"
+        data-cta="floating_wa"
         aria-label="Chat WhatsApp Sales Internet Cepat ID"
         className="group flex items-center gap-3 pl-4 pr-5 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-1"
       >
         <div className="relative flex items-center justify-center">
           <MessageSquare size={24} className="text-emerald-100" />
-          <span className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-emerald-300 animate-ping"></span>
+          <span className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-emerald-300 animate-ping motion-reduce:animate-none"></span>
           <span className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-emerald-300 border-2 border-emerald-600"></span>
         </div>
         <div className="text-left">

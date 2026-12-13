@@ -23,7 +23,7 @@ export default function FwaPackages() {
           <div className="shrink-0 bg-white px-5 py-3 rounded-xl shadow-sm border border-slate-200">
             <span className="text-xs text-slate-500 block uppercase font-bold tracking-wider">Status Perangkat</span>
             <span className="text-sm font-bold text-emerald-600 flex items-center gap-2 mt-1">
-              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span> Modem WiFi 5G Ready
+              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse motion-reduce:animate-none"></span> Modem WiFi 5G Ready
             </span>
           </div>
         </div>
@@ -68,6 +68,7 @@ export default function FwaPackages() {
                 href={createWaLink("Halo Sales XL SATU, saya mau daftar FWA 100Mbps Rp 243.090/bulan")}
                 target="_blank"
                 rel="noopener noreferrer"
+                data-cta="fwa_featured_100mbps"
                 className="w-full py-4 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-center shadow-lg transition-transform hover:scale-[1.02] flex items-center justify-center gap-3 border border-emerald-500"
               >
                 <QrCode size={20} className="text-emerald-200" />
@@ -132,6 +133,7 @@ export default function FwaPackages() {
                 href={createWaLink(pkg.waMessage)}
                 target="_blank"
                 rel="noopener noreferrer"
+                data-cta={`${pkg.id}_${pkg.speed}mbps`}
                 className={`w-full py-3 px-4 rounded-xl font-bold text-sm text-center transition-all ${
                   pkg.bestSeller 
                     ? 'bg-blue-600 hover:bg-blue-700 text-white shadow-md' 

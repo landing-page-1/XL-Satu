@@ -86,6 +86,7 @@ export default function TentangKami() {
                 href={createWaLink("Halo Sales Internet Cepat ID, saya mau tanya paket internet")}
                 target="_blank"
                 rel="noopener noreferrer"
+                data-cta="tentang_kami_wa"
                 className="px-4 py-2 bg-emerald-600 text-white rounded-xl font-bold text-sm hover:bg-emerald-700"
               >
                 Chat WhatsApp
