@@ -79,23 +79,48 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const gtmId = "GTM-NW6Z4NDF";
+  const googleAdsId = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID || "";
+  const googleAdsWaLabel = process.env.NEXT_PUBLIC_GOOGLE_ADS_WA_LABEL || "";
+
   return (
     <html lang="id" className="scroll-smooth">
       <body
         className={`${plusJakartaSans.variable} font-sans antialiased bg-slate-50 text-slate-900 selection:bg-blue-200 selection:text-blue-900`}
       >
+        <noscript>
+          <iframe
+            src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`}
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
+
         {children}
 
-        {/* Google Tag */}
-        <Script
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-NW6Z4NDF"
-          strategy="afterInteractive"
-        />
-        <Script id="google-ads-config" strategy="afterInteractive">
+        {/* Google Tag Manager Initialization + Optional Direct Google Ads Tag */}
+        {googleAdsId && (
+          <Script
+            src={`https://www.googletagmanager.com/gtag/js?id=${googleAdsId}`}
+            strategy="afterInteractive"
+          />
+        )}
+        <Script id="gtm-and-ads-init" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
+            window.dataLayer.push({
+              'gtm.start': new Date().getTime(),
+              event: 'gtm.js'
+            });
+
+            function gtag(){window.dataLayer.push(arguments);}
+            window.gtag = window.gtag || gtag;
+
+            ${googleAdsId ? `
             gtag('js', new Date());
+            gtag('config', '${googleAdsId}');
+            ` : ""}
 
             document.addEventListener('click', function(e) {
               var anchor = e.target && e.target.closest ? e.target.closest('a') : null;
@@ -105,16 +130,23 @@ export default function RootLayout({
                 window.dataLayer.push({
                   event: 'whatsapp_click',
                   whatsapp_url: href,
-                  link_text: (anchor.innerText || '').trim()
+                  link_text: (anchor.innerText || '').trim(),
+                  cta_location: anchor.getAttribute('data-cta') || 'link'
                 });
+                ${googleAdsId && googleAdsWaLabel ? `
                 gtag('event', 'conversion', {
-                  event_category: 'WhatsApp',
-                  event_label: href
+                  send_to: '${googleAdsId}/${googleAdsWaLabel}'
                 });
+                ` : ""}
               }
             });
           `}
         </Script>
+        <Script
+          id="google-tag-manager"
+          src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`}
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

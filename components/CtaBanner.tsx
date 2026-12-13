@@ -1,6 +1,7 @@
 import React from "react";
-import { MessageSquare } from "lucide-react";
-import { createWaLink, waNumber } from "@/data/content";
+import { Phone } from "lucide-react";
+import { createWaLink } from "@/data/content";
+import CheckAreaForm from "@/components/CheckAreaForm";
 
 export default function CtaBanner() {
   const formattedWa = "0878-7410-3003";
@@ -11,44 +12,51 @@ export default function CtaBanner() {
         <div className="bg-gradient-to-r from-slate-900 via-blue-900 to-blue-700 text-white rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden border border-slate-800">
           <div className="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-emerald-500 opacity-20 blur-3xl pointer-events-none"></div>
           <div className="absolute top-0 left-1/4 w-64 h-64 rounded-full bg-blue-500 opacity-20 blur-3xl pointer-events-none"></div>
-          
+
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
-            <div className="lg:col-span-8 space-y-4">
+            <div className="lg:col-span-7 space-y-5">
               <span className="px-4 py-1.5 rounded-full bg-emerald-500 text-slate-900 text-xs font-extrabold uppercase inline-block shadow-sm">
                 Layanan Pengecekan Area Gratis
               </span>
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
                 Mau Cek Jangkauan Area atau Tanya Promo Terbaik?
               </h2>
-              <p className="text-lg text-blue-100 max-w-xl">
+              <p className="text-base md:text-lg text-blue-100 max-w-xl leading-relaxed">
                 Tim sales partner mandiri kami siap mengecek titik kover Fiber/FWA di lokasi Anda dalam hitungan menit tanpa ribet.
               </p>
-            </div>
-            
-            <div className="lg:col-span-4 flex flex-col items-stretch gap-4">
-              <div className="bg-white text-slate-900 p-6 rounded-2xl shadow-lg text-center border border-slate-100">
-                <span className="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-1">Hotline Sales WhatsApp</span>
-                <a
-                  href={`https://wa.me/${waNumber}`}
-                  className="text-3xl font-extrabold text-slate-900 hover:text-blue-600 transition-colors block my-2"
-                >
-                  {formattedWa}
-                </a>
-                <span className="text-xs text-emerald-600 flex items-center justify-center gap-1.5 font-bold mt-2">
-                  <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                  Fast Response Setiap Hari (08:00 - 21:00)
-                </span>
+
+              <div className="inline-flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5 bg-slate-900/50 border border-white/15 rounded-2xl px-5 py-4 backdrop-blur-sm">
+                <div>
+                  <span className="text-[10px] text-blue-200 font-bold uppercase tracking-wider block">
+                    Hotline Sales WhatsApp (Yanti)
+                  </span>
+                  <a
+                    href={createWaLink(
+                      "Halo Sales XL SATU, saya mau cek jangkauan area pemasangan"
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-cta="cek_area_hotline"
+                    className="text-2xl font-extrabold text-white hover:text-emerald-300 transition-colors inline-flex items-center gap-2 mt-0.5"
+                  >
+                    <Phone size={20} className="text-emerald-400" />
+                    {formattedWa}
+                  </a>
+                </div>
+                <div className="sm:border-l sm:border-white/15 sm:pl-5">
+                  <span className="text-xs text-emerald-300 flex items-center gap-1.5 font-bold">
+                    <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    Fast Response Setiap Hari
+                  </span>
+                  <span className="text-xs text-blue-100 block mt-0.5">
+                    08:00 – 21:00 WIB
+                  </span>
+                </div>
               </div>
-              
-              <a
-                href={createWaLink("Halo Sales XL, saya mau tanya paket internet dan cek jangkauan lokasi saya")}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full py-4 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-center shadow-lg shadow-emerald-900/30 transition-all hover:scale-[1.02] flex items-center justify-center gap-3"
-              >
-                <MessageSquare className="w-5 h-5 text-emerald-200" />
-                <span>Hubungi Sales via WhatsApp Sekarang</span>
-              </a>
+            </div>
+
+            <div className="lg:col-span-5">
+              <CheckAreaForm />
             </div>
           </div>
         </div>
